@@ -1,0 +1,25 @@
+[project]
+name = "decembre-2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "y25dioua", email = "yasser.dioua@imt-atlantique.net" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "networkx>=3.7",
+    "nltk>=3.10.4",
+]
+
+[project.scripts]
+decembre-2 = "decembre_2:main"
+
+[build-system]
+requires = ["uv_build>=0.12.22,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
